@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>💰 Expense Tracker</h1>
+    <div class="summary">
+      <p>Total Spent</p>
+      <h2>₹<span id="total">0</span></h2>
+    </div>
+    <input id="name" placeholder="Expense name">
+    <input id="amount" type="number" placeholder="Amount">
+    <select id="category">
+      <option>🍔 Food</option>
+      <option>🚌 Travel</option>
+      <option>📚 Study</option>
+      <option>🛍️ Shopping</option>
+      <option>📦 Other</option>
+    </select>
+    <button id="add">+ Add Expense</button>
+    <canvas id="chart"></canvas>
+    <ul id="list"></ul>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
